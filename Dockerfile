@@ -1,4 +1,4 @@
-FROM trafex/php-nginx:3.14.0
+FROM trafex/php-nginx:3.15.0
 
 USER root
 
